@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Resonance dibimbing Login,50,17259,718,25693,7728.38,0.000%,1.90302,71.41,3.97,38427.0
+TOTAL,50,17259,718,25693,7728.38,0.000%,1.90302,71.41,3.97,38427.0
